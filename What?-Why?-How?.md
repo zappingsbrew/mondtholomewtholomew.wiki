@@ -70,7 +70,3 @@ Open an issue here on GitHub and describe the way you would want the feature to 
 
 You may fork Mondtholomewtholomew, develop it and make a Pull Request. I'm willing to pull improvements, fixes and features but if you're adding new stuff, it would be better for both of us if you first made a feature request explaining what you intend to do.
 
-# How do I take down Mondtholomewtholomew because it's infringing on my copyright?
-
-CONTINUE TO WORK ON YOUR SKIN, REISIR!
-
