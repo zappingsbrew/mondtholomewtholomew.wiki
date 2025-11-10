@@ -30,7 +30,7 @@ Please first read this wiki. If the answer is not found or your issue is related
 
 Open an issue here on GitHub and describe the bug and the steps to reproduce it. If you have a feature request, please describe the way you would want the feature to function and the reason why it should be added (eg. why it's useful).
 
-# Note:
+# Note
 
 Scroll up there's a sidebar full of topics, read them before asking for help!
 
