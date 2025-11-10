@@ -1,8 +1,8 @@
-How to access and modify the Mondtholomew variables file.
+How to access and modify the Mondtholomewtholomew variables file.
 
 # Accessing the settings
 
-To access the variables file, right click any Mondtholomew skin and choose "Edit variables"
+To access the variables file, right click any Mondtholomewtholomew skin and choose "Edit variables"
 
 ![image](https://user-images.githubusercontent.com/93496808/230788390-9729ddab-c39d-4af0-a574-8a929d6eee15.png)
 
@@ -14,19 +14,19 @@ The variables are grouped, so every option that affects the clock is under the C
 
 # Applying the changes
 
-Save the file (`ctrl + S`) then right click any Mondtholomew skin and choose "Refresh Mondtholomew". This loads your new settings to all of the Mondtholomew skins.
+Save the file (`ctrl + S`) then right click any Mondtholomewtholomew skin and choose "Refresh Mondtholomewtholomew". This loads your new settings to all of the Mondtholomewtholomew skins.
 
 ![image](https://user-images.githubusercontent.com/93496808/230788546-08b0efb3-7ff2-4664-950c-172f72d378d4.png)
 
 # Commonly changed settings
 
-Below are the most commonly changed Mondtholomew settings
+Below are the most commonly changed Mondtholomewtholomew settings
 
 ## Changing the clock font
 
-If you just installed Mondtholomew, you can right click the clock and choose the last option. This is a one-time-use option.
+If you just installed Mondtholomewtholomew, you can right click the clock and choose the last option. This is a one-time-use option.
 
-The variable ClockFont can be changed back to Quicksand to revert this. You may use any font that's installed on your computer. You can get font names from notepads font selector, or by double clicking the font file. You may also add fonts to just Mondtholomew by moving the font file into `@Resources\Fonts`.
+The variable ClockFont can be changed back to Quicksand to revert this. You may use any font that's installed on your computer. You can get font names from notepads font selector, or by double clicking the font file. You may also add fonts to just Mondtholomewtholomew by moving the font file into `@Resources\Fonts`.
 
 ## Changing the colors
 
@@ -34,7 +34,7 @@ Change `MainColor` and `AccentColor` in the variables file to an RGB color code.
 
 ## Size
 
-You can resize any Mondtholomew skin by putting your mouse on top of it and scrolling up or down.
+You can resize any Mondtholomewtholomew skin by putting your mouse on top of it and scrolling up or down.
 
 ## 12h time
 
