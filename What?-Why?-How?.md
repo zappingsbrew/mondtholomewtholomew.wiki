@@ -6,7 +6,7 @@ Mondtholomewtholomew is a "successor" of Reisir's ever popular [Mondtholomew](ht
 
 # Why?
 
-Reisir stopped working on Mondtholomew on March 11, 2023, so I have to continue working on it, fix weather skin, and improve on it.
+Reisir stopped working on Mondtholomew on March 11, 2024, so I have to continue working on it, fix weather skin, and improve on it.
 
 ## List of things Mondtholomewtholomew fixes:
 
