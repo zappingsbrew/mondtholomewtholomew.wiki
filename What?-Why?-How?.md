@@ -6,7 +6,7 @@ Mondtholomewtholomew is a "successor" of Reisir's ever popular [Mondtholomew](ht
 
 # Why?
 
-Reisir stopped working on Mondtholomew on March 11, 2023, so I have to continue working on it, fixed weather skins, and improve on it.
+Reisir stopped working on Mondtholomew on March 11, 2023, so I have to continue working on it, fix weather skin, and improve on it.
 
 ## List of things Mondtholomewtholomew fixes:
 
@@ -44,11 +44,11 @@ Enable the `Show desktop overlay when using media keys` setting in Spotify setti
 
 # How do I deactivate `     `, I only want the clock?
 
-Read the [Using Rainmeter guide](https://docs.rainmeter.net/manual/getting-started/using-rainmeter/). Mondtholomew is made out of multiple skins, each of which can be unloaded or loaded independently.
+Read the [Using Rainmeter guide](https://docs.rainmeter.net/manual/getting-started/using-rainmeter/). Mondtholomewtholomew is made out of multiple skins, each of which can be unloaded or loaded independently.
 
 # How do I change `    ` ?
 
-Read the [Changing settings](https://github.com/reisir/mondtholomew/wiki/Changing-settings) guide.
+Read the [Changing settings](https://github.com/Zappingsbrew/mondtholomewtholomew/wiki/Changing-settings) guide.
 
 # How do I install Mondtholomewtholomew? 
 
