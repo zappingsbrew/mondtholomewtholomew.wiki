@@ -22,5 +22,5 @@ Scroll down to the WEATHER section and change the `WeatherUnits=m` from `m` to `
 
 Save the variables file (`ctrl + S`)
 
-Right click any Mondtholomew skin and choose "Refresh Mondtholomew"
+Right click any Mondtholomewtholomew skin and choose "Refresh Mondtholomewtholomew"
 
