@@ -48,11 +48,11 @@ Read the [Using Rainmeter guide](https://docs.rainmeter.net/manual/getting-start
 
 # How do I change `    ` ?
 
-Read the [Changing settings](https://github.com/Zappingsbrew/mondtholomewtholomew/wiki/Changing-settings) guide.
+Read the [Changing settings](https://github.com/zappingsbrew/mondtholomewtholomew/wiki/Changing-settings) guide.
 
 # How do I install Mondtholomewtholomew? 
 
-Please refer to the [Home](https://github.com/Zappingsbrew/mondtholomewtholomew/wiki) page of the wiki.
+Please refer to the [Home](https://github.com/zappingsbrew/mondtholomewtholomew/wiki) page of the wiki.
 
 # How do I get help with Mondtholomewtholomew?
 
