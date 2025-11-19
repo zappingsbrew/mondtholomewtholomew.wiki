@@ -54,7 +54,7 @@ Read the [Changing settings](https://github.com/Zappingsbrew/mondtholomewtholome
 
 Please refer to the [Home](https://github.com/Zappingsbrew/mondtholomewtholomew/wiki) page of the wiki.
 
-# How do I get get help with Mondtholomewtholomew?
+# How do I get help with Mondtholomewtholomew?
 
 Please first read this wiki. If the answer is not found or your issue is related to Rainmeter itself, join the [Rainmeter discord](https://discord.gg/rainmeter) and ask in the #help channel. I would prefer if you used this method of getting help, instead of opening an issue here on GitHub. 
 
