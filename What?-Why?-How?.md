@@ -2,7 +2,7 @@ Frequently asked questions about Mondtholomewtholomew
 
 # What? 
 
-Mondtholomewtholomew is a "successor" of Reisir's ever popular [Mondtholomew](https://github.com/reisir/Mondtholomew), which is also a "remix" of ApexXx-SenSei's ever popular [Mond](https://www.deviantart.com/apexxx-sensei/art/Mond-762455575). It is made to continued development for the now-archived Mondtholomew, fix issues, and provide a generally better experience.
+Mondtholomewtholomew is a "successor" of Reisir's ever popular [Mondtholomew](https://github.com/reisir/Mondtholomew), which is also a "remix" of ApexXx-SenSei's ever popular [Mond](https://www.deviantart.com/apexxx-sensei/art/Mond-762455575). It is made to continue development for the now-archived Mondtholomew, fix issues, and provide a generally better experience.
 
 # Why?
 
