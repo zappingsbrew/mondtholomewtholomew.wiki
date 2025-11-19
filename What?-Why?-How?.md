@@ -16,7 +16,7 @@ Mondtholomew's api key is now outdated in 2025, it is finally fixed so you don't
 
 ### Font
 
-Mondtholomewtholomew includes the font but doesn't use it by default. You may enable it by editing the settings, but you can finally toggle back to the new font again (soon).
+Mondtholomewtholomew includes the font but doesn't use it by default. You may enable it by editing the settings, but you can finally toggle back to the new font again.
 
 ### Centering
 
