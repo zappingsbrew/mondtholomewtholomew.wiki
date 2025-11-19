@@ -20,7 +20,7 @@ If double clicking the .rmskin file prompts you to select a program to open it w
 
 # Using Mondtholomewtholomew
 
-Please refer to the sidebar on the right for more wiki articles. The [What? Why? How?](https://github.com/reisir/mondtholomewtholomew/wiki/What%3F-Why%3F-How%3F) page contains answers to frequently asked questions.
+Please refer to the sidebar on the right for more wiki articles. The [What? Why? How?](https://github.com/zappingsbrew/mondtholomewtholomew/wiki/What%3F-Why%3F-How%3F) page contains answers to frequently asked questions.
 
 # Getting help using Mondtholomewtholomew (and Rainmeter in general)
 
