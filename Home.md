@@ -12,7 +12,7 @@ Use the sidebar to navigate topics
 
 3. Run the .rmskin installer.
 
-4. Read through the installer. If you do not deselect the "Load included layout" checkbox, Rainmeter will load the included Mondtholomew layout and override any other skins you had loaded. This does not remove the skins you had, just unloads them. If you do not have skins loaded or want to load the Mondtholomewtholomew layout, leave the checkbox selected.
+4. Read through the installer. If you do not deselect the "Load included layout" checkbox, Rainmeter will load the included Mondtholomewtholomew layout and override any other skins you had loaded. This does not remove the skins you had, just unloads them. If you do not have skins loaded or want to load the Mondtholomewtholomew layout, leave the checkbox selected.
 
 5. Click install.
 
@@ -20,7 +20,7 @@ If double clicking the .rmskin file prompts you to select a program to open it w
 
 # Using Mondtholomewtholomew
 
-Please refer to the sidebar on the right for more wiki articles. The [What? Why? How?](https://github.com/reisir/mondtholomew/wiki/What%3F-Why%3F-How%3F) page contains answers to frequently asked questions.
+Please refer to the sidebar on the right for more wiki articles. The [What? Why? How?](https://github.com/reisir/mondtholomewtholomew/wiki/What%3F-Why%3F-How%3F) page contains answers to frequently asked questions.
 
 # Getting help using Mondtholomewtholomew (and Rainmeter in general)
 
